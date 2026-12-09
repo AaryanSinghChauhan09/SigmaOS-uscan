@@ -1,0 +1,22 @@
+[component]
+name = "SigmaOS-uscan"
+kind = "library"
+version = "0.1.0"
+format = "rust"
+id = "uscan"
+license = "GPL-3.0-or-later"
+description = "uscan-compatible debian/watch parser, upstream version extraction (regex capture groups), and dpkg version comparison"
+
+[component.metadata]
+category = "packaging"
+branch = "main"
+docs = "README.md"
+
+[contract]
+provides = ["uscan", "sigmaos-uscan"]
+depends_on = []
+
+[maturity]
+status = "stable"
+test_evidence = "cargo test: 10 unit tests green; clippy -D warnings clean; fmt clean"
+next_milestone = "HTTP directory-listing fetch (offline mode stays default); mangle options (downloadurlmangle/filenamemangle); version-script plugins"
