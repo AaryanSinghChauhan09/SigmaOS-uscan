@@ -27,3 +27,7 @@ cargo fmt --check
 - `deb_version_compare` implements dpkg ordering: epoch, last-hyphen
   revision split, digit-run numeric compare, `~` lowest.
 - `latest_changelog_version` reads the first `name (version)` stanza.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-uscan-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
