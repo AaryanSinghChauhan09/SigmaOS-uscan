@@ -1,6 +1,6 @@
 ---
 name: sigmaos-uscan-maintenance
-description: Maintain SigmaOS-uscan (packaging): uscan-compatible debian/watch parser, upstream version extraction (regex capture groups), and dpkg version comparison
+description: "Maintain SigmaOS-uscan (packaging): uscan-compatible debian/watch parser, upstream version extraction (regex capture groups), and dpkg version comparison"
 ---
 
 # SigmaOS-uscan Maintenance & Parity Skill
