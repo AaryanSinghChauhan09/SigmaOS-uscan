@@ -14,7 +14,7 @@ Use this skill whenever modifying `SigmaOS-uscan` code, manifests, tests, or doc
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes
 - **Provides:** `uscan`, `sigmaos-uscan`
 - **Depends On:** None declared
-- **Test Evidence:** cargo test: 10 unit tests green; clippy -D warnings clean; fmt clean
+- **Test Evidence:** cargo test: 10 unit tests green; clippy -D warnings clean; fmt clean; `tests/build-deb.sh` green — installs as `/usr/bin/sigmaos-uscan` (never `/usr/bin/uscan`, devscripts collision)
 - **Next Milestone:** HTTP directory-listing fetch (offline mode stays default); mangle options (downloadurlmangle/filenamemangle); version-script plugins
 
 ## 2. Source of Truth

@@ -29,6 +29,16 @@ Options: `--watch=FILE` (default `debian/watch`), `--changelog=FILE`
 `newest_version`, `deb_version_compare`, `status`,
 `latest_changelog_version`.
 
+## Packaging
+
+`scripts/build-deb.sh` builds the binary with cargo and packs it as
+`sigmaos-uscan_<ver>_<arch>.deb` via `dpkg-deb` for the SigmaOS Debian
+overlay (`SigmaOS-pkgs-deb`, suite `trixie-sigmaos`). The binary
+installs as `/usr/bin/sigmaos-uscan` — deliberately **not**
+`/usr/bin/uscan` — so it cannot collide with devscripts. Depends:
+`libc6`. `tests/build-deb.sh` verifies the package. Flags: `--debug`,
+`--output=DIR`, `--version=VER` (default `0.1.0-1` from `Cargo.toml`).
+
 ## See Also
 
 - SigmaOS-dpkg-parsechangelog — changelog stanza parser
