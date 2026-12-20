@@ -60,7 +60,7 @@ install -m 644 debian/copyright \
     printf '  * Initial SigmaOS overlay packaging.\n\n'
     printf ' -- SigmaOS Contributors <sigmaos@users.noreply.github.com>  %s\n' \
         "$(date -u '+%a, %d %b %Y %H:%M:%S %z')"
-} | gzip -n > "${STAGE}/usr/share/doc/sigmaos-uscan/changelog.Debian.gz"
+} | gzip -9n > "${STAGE}/usr/share/doc/sigmaos-uscan/changelog.Debian.gz"
 
 cat > "${STAGE}/DEBIAN/control" <<EOF
 Package: sigmaos-uscan
@@ -77,5 +77,5 @@ EOF
 
 mkdir -p "$OUT"
 DEB="${OUT}/sigmaos-uscan_${DEB_VERSION}_${ARCH}.deb"
-dpkg-deb --build --root-owner-group "$STAGE" "$DEB" >/dev/null
+dpkg-deb --build -Zxz --root-owner-group "$STAGE" "$DEB" >/dev/null
 echo "$DEB"
