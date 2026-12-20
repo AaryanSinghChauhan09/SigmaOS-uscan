@@ -62,6 +62,15 @@ install -m 644 debian/copyright \
         "$(date -u '+%a, %d %b %Y %H:%M:%S %z')"
 } | gzip -9n > "${STAGE}/usr/share/doc/sigmaos-uscan/changelog.Debian.gz"
 
+# Strip ELF payloads — Debian ships stripped binaries (lintian
+# unstripped-binary-or-object); shell-script payloads are skipped.
+for f in "${STAGE}"/usr/bin/* "${STAGE}"/usr/sbin/* "${STAGE}"/usr/lib/*; do
+    [ -f "$f" ] || continue
+    if [ "$(head -c 4 "$f" 2>/dev/null | od -An -tx1 | tr -d ' \n')" = "7f454c46" ]; then
+        strip --strip-unneeded "$f"
+    fi
+done
+
 cat > "${STAGE}/DEBIAN/control" <<EOF
 Package: sigmaos-uscan
 Version: ${DEB_VERSION}
