@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-uscan
 - **Description:** uscan-compatible debian/watch parser, upstream version extraction (regex capture groups), and dpkg version comparison
-- **Implementation:** Rust crate — 2 source file(s), ~718 LOC
+- **Implementation:** Rust — 2 source file(s), ~718 LOC + 3 shell script(s), ~135 LOC
 - **Language:** rust · **Maturity:** stable
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(wiki): Debian-track readiness pointer for agents (2026-12-20)
