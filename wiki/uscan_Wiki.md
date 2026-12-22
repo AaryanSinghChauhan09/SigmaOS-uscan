@@ -6,7 +6,7 @@ uscan-compatible debian/watch parser, upstream version extraction (regex capture
 
 SigmaOS-uscan is a SigmaOS component. **Kind:** library · **Category:** packaging
 
-**Provides:** `uscan` `sigmaos-uscan`
+**Provides:** `uscan`, `sigmaos-uscan`
 
 **Depends on:** (none)
 
