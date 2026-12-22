@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  uscan  sigmaos-uscan
+- Provides:  `uscan`, `sigmaos-uscan`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
