@@ -55,7 +55,7 @@ GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure de
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** HTTP directory-listing fetch (offline mode stays default); mangle options (downloadurlmangle/filenamemangle); version-script plugins
 - **Test evidence:** cargo test: 10 unit tests green; clippy -D warnings clean; fmt clean; tests/build-deb.sh: dpkg-deb pack + --help
 - Declared next milestone: HTTP directory-listing fetch (offline mode stays default); mangle options (downloadurlmangle/filenamemangle); version-script plugins
