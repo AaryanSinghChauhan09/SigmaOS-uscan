@@ -4,6 +4,7 @@ kind = "library"
 version = "0.1.0"
 format = "rust"
 id = "uscan"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "uscan-compatible debian/watch parser, upstream version extraction (regex capture groups), and dpkg version comparison"
 
