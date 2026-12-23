@@ -39,6 +39,12 @@ installs as `/usr/bin/sigmaos-uscan` — deliberately **not**
 `libc6`. `tests/build-deb.sh` verifies the package. Flags: `--debug`,
 `--output=DIR`, `--version=VER` (default `0.1.0-1` from `Cargo.toml`).
 
+## What's next
+
+- Declared next milestone: HTTP directory-listing fetch (offline mode stays default); mangle options (downloadurlmangle/filenamemangle); version-script plugins
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - SigmaOS-dpkg-parsechangelog — changelog stanza parser
