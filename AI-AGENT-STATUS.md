@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-uscan
 - **Description:** uscan-compatible debian/watch parser, upstream version extraction (regex capture groups), and dpkg version comparison
-- **Implementation:** Rust — 2 source file(s), ~718 LOC + 3 shell script(s), ~135 LOC
+- **Implementation:** Rust — 2 source file(s), ~718 LOC + 3 shell script(s), ~178 LOC
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** skills: add Kali Linux benchmarks to parity skill (2026-12-24)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
 - **Working tree:** clean
 
 ## Connection status
