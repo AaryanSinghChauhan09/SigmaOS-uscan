@@ -1,6 +1,7 @@
 ## SigmaOS-uscan
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-uscan — Development Plan
 - [uscan_Wiki](uscan_Wiki.md) — SigmaOS-uscan Component Wiki
 
 ## Fleet
